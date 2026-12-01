@@ -12,6 +12,15 @@
       "tintColor": "BD93F9",
       "versions": [
         {
+          "version": "1.1.227",
+          "buildVersion": "227",
+          "date": "2026-12-01T16:22:52Z",
+          "downloadURL": "https://github.com/goomis90/gb-dist/releases/download/v1.1.227-b227/goTask-1.1.227-widgety.ipa",
+          "size": 8926094,
+          "minOSVersion": "26.0",
+          "localizedDescription": "goodo 1.1.227 (227)"
+        },
+        {
           "version": "1.0.1.226",
           "buildVersion": "226",
           "date": "2026-12-01T16:10:35Z",
@@ -91,21 +100,12 @@
           "size": 8909643,
           "minOSVersion": "26.0",
           "localizedDescription": "goodo 0.26.0.213 (213)"
-        },
-        {
-          "version": "0.26.0.210",
-          "buildVersion": "210",
-          "date": "2026-11-21T13:59:59Z",
-          "downloadURL": "https://github.com/goomis90/gb-dist/releases/download/v0.26.0.210-b210/goTask-0.26.0.210-widgety.ipa",
-          "size": 8844921,
-          "minOSVersion": "26.0",
-          "localizedDescription": "goodo 0.26.0.210 (210)"
         }
       ],
-      "version": "1.0.1.226",
-      "versionDate": "2026-12-01T16:10:35Z",
-      "downloadURL": "https://github.com/goomis90/gb-dist/releases/download/v1.0.1.226-b226/goTask-1.0.1.226-widgety.ipa",
-      "size": 8926111
+      "version": "1.1.227",
+      "versionDate": "2026-12-01T16:22:52Z",
+      "downloadURL": "https://github.com/goomis90/gb-dist/releases/download/v1.1.227-b227/goTask-1.1.227-widgety.ipa",
+      "size": 8926094
     },
     {
       "name": "goonote",
