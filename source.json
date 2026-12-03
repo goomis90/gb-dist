@@ -150,6 +150,15 @@
       "tintColor": "F1FA8C",
       "versions": [
         {
+          "version": "0.2.0.5",
+          "buildVersion": "5",
+          "date": "2026-12-03T11:28:59Z",
+          "downloadURL": "https://github.com/goomis90/gb-dist/releases/download/goomail-v0.2.0.5/goomail-0.2.0.5.ipa",
+          "size": 2399450,
+          "minOSVersion": "26.0",
+          "localizedDescription": "goomail 0.2.0.5 (5)"
+        },
+        {
           "version": "0.1.1.4",
           "buildVersion": "4",
           "date": "2026-12-03T11:00:41Z",
@@ -168,10 +177,10 @@
           "localizedDescription": "goomail 0.1.0.3 (3)"
         }
       ],
-      "version": "0.1.1.4",
-      "versionDate": "2026-12-03T11:00:41Z",
-      "downloadURL": "https://github.com/goomis90/gb-dist/releases/download/goomail-v0.1.1.4/goomail-0.1.1.4.ipa",
-      "size": 2298750
+      "version": "0.2.0.5",
+      "versionDate": "2026-12-03T11:28:59Z",
+      "downloadURL": "https://github.com/goomis90/gb-dist/releases/download/goomail-v0.2.0.5/goomail-0.2.0.5.ipa",
+      "size": 2399450
     }
   ],
   "news": []
