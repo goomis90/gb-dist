@@ -139,6 +139,30 @@
       "versionDate": "2026-11-22T22:34:50Z",
       "downloadURL": "https://github.com/goomis90/gb-dist/releases/download/goolist-v0.1.0.7/goolist-0.1.0.7.ipa",
       "size": 725475
+    },
+    {
+      "name": "goomail",
+      "bundleIdentifier": "com.goomis.goomail",
+      "developerName": "goomis",
+      "subtitle": "Mail",
+      "localizedDescription": "Private build.",
+      "iconURL": "https://raw.githubusercontent.com/goomis90/gb-dist/main/goomail-icon.png",
+      "tintColor": "F1FA8C",
+      "versions": [
+        {
+          "version": "0.1.0.3",
+          "buildVersion": "3",
+          "date": "2026-12-03T09:51:08Z",
+          "downloadURL": "https://github.com/goomis90/gb-dist/releases/download/goomail-v0.1.0.3/goomail-0.1.0.3.ipa",
+          "size": 2287774,
+          "minOSVersion": "26.0",
+          "localizedDescription": "goomail 0.1.0.3 (3)"
+        }
+      ],
+      "version": "0.1.0.3",
+      "versionDate": "2026-12-03T09:51:08Z",
+      "downloadURL": "https://github.com/goomis90/gb-dist/releases/download/goomail-v0.1.0.3/goomail-0.1.0.3.ipa",
+      "size": 2287774
     }
   ],
   "news": []
